@@ -13,7 +13,7 @@ import {
   Radio,
 } from "lucide-react";
 
-export function VoiceCallPage() {
+function VoiceCallPage() {
   const [callStatus, setCallStatus] = useState<"idle" | "connecting" | "active">("idle");
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [isMuted, setIsMuted] = useState(false);
