@@ -135,12 +135,12 @@ function VoiceCallPage() {
             </div>
 
             <h1 className="text-2xl font-bold text-slate-900 mb-1">
-              Rahim Tech Assistant
+              i Rahim Tech Assistant
             </h1>
             <p className="text-sm text-slate-500 mb-6 leading-relaxed">
               {callStatus === "connecting"
                 ? "AI Agent se call connect ho rahi hai..."
-                : "Apne personal AI agent se direct voice call par baat karne ke liye button dabayein."}
+                : "i Rahim Tech k personal AI agent se direct voice call par baat karne ke liye button dabayein."}
             </p>
 
             <div className="w-full grid grid-cols-2 gap-2.5 mb-8">
